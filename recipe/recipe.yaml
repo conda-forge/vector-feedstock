@@ -1,16 +1,15 @@
 schema_version: 1
 
 context:
-  name: vector
   version: "1.9.1"
   python_min: '3.10'
 
 package:
-  name: ${{ name|lower }}
+  name: vector
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/vector-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/v/vector/vector-${{ version }}.tar.gz
   sha256: 7244d717f2dcbc03b27ac13db1d23018f1b9c8228ce1d0b485b432b249c6d5ca
 
 build:
